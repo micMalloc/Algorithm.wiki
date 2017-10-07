@@ -7,5 +7,5 @@
          Like Bubble percolate up to the sky
 
 2. Complexity
-   * Time Complexity : O(n2)
+   * Time Complexity : O(n*n)
    * Space Complexity : O(n) <n is size of a list>
