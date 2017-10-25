@@ -14,5 +14,5 @@
      - **Binary Heap** : O(ElogV(base 2))
 
 ## Implementation
-   * **C**
+   * **[C](https://github.com/micMalloc/Algorithm/blob/master/Graph/Prim.c)**
    * **C ++**
