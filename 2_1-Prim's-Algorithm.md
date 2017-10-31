@@ -1,8 +1,9 @@
 ## Definition
-   * A **Greedy Algorithm** that finds a **Minimum Spanning Tree** 
+   * Prim's Algorithm is a **Greedy Algorithm** that finds a **Minimum Spanning Tree** 
 
 ## Description
-   * Start from a arbitrary node of and **Undirected Graph**
+   * Use Queue Data-Structure
+   * Start from a arbitrary node of and **Undirected Connected Graph**
    * Examine **all Adjacent nodes** of the selected node
    * Pick a **Minimum-Weight Edge**
    * **Continue** from the Selected Adjacent Node
