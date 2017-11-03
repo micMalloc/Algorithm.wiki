@@ -2,7 +2,7 @@
    * Prim's Algorithm is a **Greedy Algorithm** that finds a **Minimum Spanning Tree** 
 
 ## Description
-   * Use Queue Data-Structure
+   * Use **Queue** Data-Structure
    * Start from a arbitrary node of and **Undirected Connected Graph**
    * Examine **all Adjacent nodes** of the selected node
    * Pick a **Minimum-Weight Edge**
